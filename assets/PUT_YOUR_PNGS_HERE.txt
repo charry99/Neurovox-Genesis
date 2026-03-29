@@ -1,0 +1,16 @@
+Put your real transparent PNGs into the asset folders.
+
+Example names:
+- assets/Background/Blue Studio#40.png
+- assets/Background/Dark Gradient#25.png
+- assets/Head/Robot Head#8.png
+- assets/Hair/Curly Blonde#10.png
+- assets/Face/VR Visor#6.png
+- assets/Accessories/Gold Chain#4.png
+- assets/Accessories/None#30.png
+
+Tips:
+- Keep every layer the same size
+- Center-align all traits
+- Use transparent PNGs
+- Use None#weight.png for optional traits

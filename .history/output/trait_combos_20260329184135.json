@@ -1,0 +1,10 @@
+[
+  {"face": "normal", "hair": "cap", "accessory": "chain"},
+  {"face": "normal", "hair": "curly", "accessory": "headphones"},
+  {"face": "visor", "hair": "cap", "accessory": "glasses"},
+  {"face": "visor", "hair": "long", "accessory": "chain"},
+  {"face": "robot", "hair": "curly", "accessory": "glasses"},
+  {"face": "robot", "hair": "long", "accessory": "headphones"},
+  {"face": "normal", "hair": "long", "accessory": "glasses"},
+  {"face": "visor", "hair": "curly", "accessory": "headphones"}
+]

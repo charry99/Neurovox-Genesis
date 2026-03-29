@@ -1,0 +1,47 @@
+{
+  "name": "Voxel Brain Society #23",
+  "description": "Premium voxel NFT collection generated from layered transparent PNG assets.",
+  "image": "ipfs://REPLACE_WITH_CID/23.png",
+  "edition": 23,
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Background_dark_elite_light"
+    },
+    {
+      "trait_type": "Base",
+      "value": "Base_dark_elite"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Head_ice_blue_light"
+    },
+    {
+      "trait_type": "Hair",
+      "value": "Hair_dark_elite"
+    },
+    {
+      "trait_type": "Face",
+      "value": "Face_dark_elite_dark"
+    },
+    {
+      "trait_type": "Top",
+      "value": "Top_luxury_gold"
+    },
+    {
+      "trait_type": "Bottom",
+      "value": "Bottom_dark_elite_light"
+    },
+    {
+      "trait_type": "Shoes",
+      "value": "Shoes_luxury_gold_light"
+    },
+    {
+      "trait_type": "Accessories",
+      "value": "Accessories_cyber_neon"
+    }
+  ],
+  "compiler": "OpenAI Premium Pro Generator",
+  "seller_fee_basis_points": 500,
+  "external_url": "https://example.com"
+}

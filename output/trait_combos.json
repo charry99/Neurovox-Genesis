@@ -1,0 +1,4997 @@
+[
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "glasses"
+  },
+  {
+    "face": "visor",
+    "hair": "long",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "long",
+    "accessory": "headphones"
+  },
+  {
+    "face": "normal",
+    "hair": "curly",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "glasses"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "chain"
+  },
+  {
+    "face": "visor",
+    "hair": "curly",
+    "accessory": "headphones"
+  },
+  {
+    "face": "robot",
+    "hair": "cap",
+    "accessory": "chain"
+  },
+  {
+    "face": "robot",
+    "hair": "curly",
+    "accessory": "headphones"
+  }
+]
